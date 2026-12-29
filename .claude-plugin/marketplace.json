@@ -1,0 +1,12 @@
+{
+  "name": "deslop",
+  "description": "The deslop skill for Claude: a final pass over finished client work.",
+  "owner": { "name": "deslop contributors" },
+  "plugins": [
+    {
+      "name": "deslop",
+      "source": "./",
+      "description": "A final pass over finished client work. Removes the signs it was made with AI, cuts what the client does not need, keeps every fact that matters, and saves a clean copy with a list of changes."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Client work stays on your computer. Only the samples in examples/ belong here.
+*-clean.*
+*-changes.md
+!examples/**
+
+node_modules/
+.DS_Store
+Thumbs.db
+~$*

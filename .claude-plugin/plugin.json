@@ -1,0 +1,8 @@
+{
+  "name": "deslop",
+  "version": "1.1.0",
+  "description": "A final pass over finished client work. Removes the signs it was made with AI, cuts what the client does not need, keeps every fact that matters, and saves a clean copy with a list of changes.",
+  "author": { "name": "deslop contributors" },
+  "license": "MIT",
+  "keywords": ["ai slop", "editing", "humanise", "documents", "presentations", "spreadsheets", "infographics", "websites"]
+}
