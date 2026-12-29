@@ -12,7 +12,7 @@ A skill for Claude that checks and cleans text, Word documents, presentations, s
 | --- | --- |
 | ![Chart called Performance Overview, with no legend and an axis starting at 500](examples/chart/orders-chart.png) | ![Chart called Online orders passed walk-in orders in May, with both lines named and an axis starting at 0](examples/chart/orders-chart-clean.png) |
 
-The first chart does not say which colour is which. The skill does not guess, so this went on the list of questions. [See the full list of changes](examples/chart/orders-chart-changes.md).
+The first chart does not say which colour is which. The skill does not guess: it asked, and named the lines once it had the answer. [See the full list of changes](examples/chart/orders-chart-changes.md).
 
 The same goes for words:
 
